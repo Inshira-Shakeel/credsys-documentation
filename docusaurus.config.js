@@ -1,8 +1,6 @@
-// @ts-check
+/// @ts-check
 // `@type` JSDoc annotations allow editor autocompletion and type checking
 // (when paired with `@ts-check`).
-// There are various equivalent ways to declare your Docusaurus config.
-// See: https://docusaurus.io/docs/api/docusaurus-config
 
 import {themes as prismThemes} from 'prism-react-renderer';
 
@@ -16,13 +14,14 @@ const config = {
     v4: true,
   },
 
-  url: 'https://credsys.example.com',
-  baseUrl: '/',
-
-  organizationName: 'facebook',
-  projectName: 'docusaurus',
+  url: 'https://Inshira-Shakeel.github.io', // GitHub Pages URL
+  baseUrl: '/Credsys-WebRepo/', // repo name
+  organizationName: 'Inshira-Shakeel', // GitHub username
+  projectName: '/Credsys-WebRepo/', // repo name
+  deploymentBranch: 'gh-pages', // branch where site will be deployed
 
   onBrokenLinks: 'throw',
+  onBrokenMarkdownLinks: 'warn',
 
   i18n: {
     defaultLocale: 'en',
@@ -34,16 +33,16 @@ const config = {
       'classic',
       {
         docs: {
-          sidebarPath: './sidebars.js',
+          sidebarPath: require.resolve('./sidebars.js'),
           editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
+            'https://github.com/Inshira-Shakeel/credsys-docs/edit/main/', // edit link for GitHub
         },
 
-        // 🔥 Blog REMOVED completely
+        // Blog completely removed
         blog: false,
 
         theme: {
-          customCss: './src/css/custom.css',
+          customCss: require.resolve('./src/css/custom.css'),
         },
       },
     ],
@@ -57,7 +56,6 @@ const config = {
     },
 
     navbar: {
-      // ❌ Removed navbar title so only logo appears
       logo: {
         alt: 'Credsys Logo',
         src: 'img/file.svg',
@@ -67,10 +65,10 @@ const config = {
           type: 'docSidebar',
           sidebarId: 'tutorialSidebar',
           position: 'left',
-          label: 'About Product', // 🔄 Renamed here
+          label: 'About Product',
         },
         {
-          href: 'https://github.com/facebook/docusaurus',
+          href: 'https://github.com/Inshira-Shakeel/credsys-docs',
           label: 'GitHub',
           position: 'right',
         },
@@ -111,12 +109,12 @@ const config = {
           items: [
             {
               label: 'GitHub',
-              href: 'https://github.com/facebook/docusaurus',
+              href: 'https://github.com/Inshira-Shakeel/credsys-docs',
             },
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Credsys. Built with Docusaurus.`,
     },
 
     prism: {
